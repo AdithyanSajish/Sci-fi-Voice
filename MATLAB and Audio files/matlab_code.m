@@ -64,7 +64,7 @@ fAxis_y_cav= linspace(0, fs/2, floor(length(Ycave_mag)/2));
 fAxis_y_rob= linspace(0, fs/2, floor(length(Yrobot_mag)/2));
 
 
-% 6. Plotting Time Domain
+% Plotting Time Domain
 figure;
 subplot(3,1,1);
 plot(tx, x,'b');
@@ -87,7 +87,7 @@ xlabel('Time (s)');
 ylabel('Amplitude');
 
 
-% 7. Plotting Frequency Domain
+% Plotting Frequency Domain
 figure;
 subplot(3,1,1);
 plot(fAxis_x, X_mag(1:floor(length(X_mag)/2)), 'b'); 
@@ -111,7 +111,7 @@ ylabel('Magnitude');
 xlim([0 5000]);
 
 
-% 8. Exporting the output file
+% Exporting the output file
 audiowrite('cavern_output.wav', ycave, fs);
 audiowrite('robot_output.wav', yrobot, fs);
 disp('Processing complete. Audio files exported.');
